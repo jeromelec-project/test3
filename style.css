@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #FFFFFF;
+    color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    min-width: 320px;
+    font-size: clamp(16px, 2vw, 900px);
+}
+
+.block_header {
+    background-color: #1B3358;
+    width:100%;
+    display: flex;
+    align-items: center ;
+    justify-content: space-around;
+}
+
+h1 {
+    color: #1B3358;
+    font-size: clamp(22px, 5vw, 900px);
+    text-align: center;
+    margin: clamp(22px, 4vw, 900px);
+    text-wrap: wrap;
+
+}
+
+h2 {
+    padding: 10px;
+    font-size: clamp(18px, 3vw, 900px);
+    text-wrap: nowrap;
+    display: inline-block;
+
+}
+
+.notte_musique {
+    height:  calc(4px + 20vw);
+    max-height: 140px;
+    margin: 10px 16px 10px 38px;
+}
+
+.boutton_navs {
+    font-size: 22px;
+    width: 100%;
+    text-wrap: nowrap;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap:wrap;
+}
+
+.boutton_navs a {
+    color: #FFFFFF;
+    margin: 16px;
+}
+
+.boutton_navs a:hover {
+color:#5275AC;
+}
+
+.souligne {
+    text-decoration: underline;
+}
+
+.souligne:hover {
+    color:#5275AC;
+}
+
+.menu_lien {
+    text-decoration: none;
+}
+
+.bouton_billeterie {
+    width: 145px;
+    height: 39px;
+    color: #FFFFFF;
+    font-size: 22px;
+    background-color: #F1916D;
+    margin:  0px 38px 0px 16px;
+    border: 2px solid white;
+    border-radius: 12px;
+}
+
+.bouton_billeterie:hover {
+    background-color: #5275AC;
+}
+
+.menuburger {
+    display:none;    
+}
+
+
+
+@media (max-width: 640px) {
+
+    .block_header {
+        justify-content: space-between;
+    }
+
+    .boutton_navs {
+    display: none;
+    }
+
+    .bouton_billeterie {
+        display: none;
+    }
+
+    .menuburger {
+        display: inline-block;
+        background-image: url(../image/menu_burger_normal.png);
+        background-size: cover ;
+        background-repeat: no-repeat;
+        margin-right: 38px;
+        height: calc(5px + 23vw);
+        width: calc(5px + 23vw);
+    }
+
+    .menuburger:hover {
+    background-image: url(../image/menu_burger_hover.png);
+    }
+}
+
+/* fin de header / début du contenu */
+
+
+
+.content_box_1, .content_box_2, .content_box_3 {
+    background-color: #5275AC;
+    width: 90%;
+    margin: 0px auto clamp(60px, 10vw, 900px) auto;
+    padding: 10px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+align-items: center;
+}
+
+.text_content_box_1, .text_content_box_3 {
+    width: 40%;
+}
+
+.text_content_box_2 {
+    width: 59%;
+}
+
+.text_content_box_1, .text_content_box_3, .text_content_box_2 {
+    padding-left: clamp(5px, 2vw, 900px);
+}
+
+.bouton_achat {
+    width: 250px;
+    height: 39px;
+    color: #FFFFFF;
+    font-size: 22px;
+    background-color: #F1916D;
+    margin:  0px 38px 0px 38px;
+    border: 2px solid white;
+    border-radius: 12px;
+}
+
+.bouton_achat:hover {
+background-color:#5275AC;
+}
+
+.foto1 img {
+    width: clamp(470px, 50vw, 940px);        
+}
+
+.foto2 img {
+    width: clamp(470px, 50vw, 940px);      
+}
+
+    .text_content_box_2 {
+        padding: 0px 0px 32px 0px;
+    }
+
+@media (max-width: 960px) {
+
+    .foto1 img, .foto2 img {
+        width: clamp(100%, 50vw, 960px);
+    }
+
+    .bouton_achat {
+        margin:  38px auto 38px auto;
+    }
+
+    .text_content_box_1, .text_content_box_3, .text_content_box_2 {
+        width: 100%;
+    }
+
+    .text_content_box_1 {
+        padding: 0px 0px 32px 0px;
+    }
+
+    .text_content_box_2 {
+        padding: 0px;
+    }
+  
+    .text_content_box_3 {
+        padding: 0px 0px 16px 0px;
+    }
+}
+
+/* fin de contenu / debut du footer*/
+
+
+
+.block_footer {
+    background-color: #1B3358;
+    display:flex;
+    justify-content: space-around;
+    align-items:center;
+    width: 100%;
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+}
+
+.mentions_legales {
+    padding: 50px 30px 50px 10px;
+    display:flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.mentions_legales p {
+    white-space: nowrap;
+    display:flex; 
+    padding-right: 6px;
+}
+
+.socials {
+    width: 250px;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+
+@media (max-width:672px) {
+    .socials {
+        margin-top: 50px;
+    }
+}
+
+
+
+.social_1, .social_2 {
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin: 15px;
+}
+
+.social_1 {
+    background-image: url(../image/linkedin_normal.png);
+    height: 100px;
+    width: 100px;
+}
+
+.social_1:hover {
+    background-image: url(../image/linkedin_hover.png);
+}
+
+.social_2 {
+    background-image: url(../image/fb_normal.png);
+    height: 100px;
+    width: 100px;
+}
+
+.social_2:hover {
+    background-image: url(../image/fb_hover.png);
+}
